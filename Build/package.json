@@ -12,20 +12,20 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/HTMLToolkit/HTMLReader.git"
+    "url": "git+https://github.com/Rukamari/HTMLReader.git"
   },
   "keywords": [
     "offline",
     "pwa",
     "html-css-javascript",
-    "htmltoolkit"
+    "Rukamari"
   ],
   "author": "NellowTCS",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/HTMLToolkit/HTMLReader/issues"
+    "url": "https://github.com/Rukamari/HTMLReader/issues"
   },
-  "homepage": "https://github.com/HTMLToolkit/HTMLReader#readme",
+  "homepage": "https://github.com/Rukamari/HTMLReader#readme",
   "dependencies": {
     "epubjs": "^0.4.2",
     "vite": "^8.3.5"
